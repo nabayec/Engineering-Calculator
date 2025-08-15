@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineer's Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="calculator-header">
+            <h1 class="title">🔧 Engineer's Calculator</h1>
+            <p class="subtitle">Professional Unit Conversion & Calculations</p>
+        </header>
+
+        <div class="calculator-grid">
+            <!-- Length Conversion Section -->
+            <div class="conversion-section">
+                <h2 class="section-title">📏 Length Conversion</h2>
+                
+                <div class="conversion-group">
+                    <h3>Meters to Imperial</h3>
+                    <div class="input-group">
+                        <input type="number" id="meters" placeholder="Enter meters" step="0.001">
+                        <label for="meters">Meters (m)</label>
+                    </div>
+                    <div class="result-group">
+                        <div class="result-item">
+                            <span class="result-value" id="meters-to-feet">0</span>
+                            <span class="result-unit">feet</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-value" id="meters-to-inches">0</span>
+                            <span class="result-unit">inches</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="conversion-group">
+                    <h3>Imperial to Meters</h3>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <input type="number" id="feet" placeholder="Enter feet" step="0.01">
+                            <label for="feet">Feet</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="inches" placeholder="Enter inches" step="0.01">
+                            <label for="inches">Inches</label>
+                        </div>
+                    </div>
+                    <div class="result-group">
+                        <div class="result-item">
+                            <span class="result-value" id="imperial-to-meters">0</span>
+                            <span class="result-unit">meters</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feet to Haat & Meter Section -->
+            <div class="conversion-section">
+                <h2 class="section-title">🦶 Feet Conversions</h2>
+                
+                <div class="conversion-group">
+                    <h3>Feet to Haat</h3>
+                    <div class="input-group">
+                        <input type="number" id="feet-to-haat" placeholder="Enter feet" step="0.01">
+                        <label for="feet-to-haat">Feet</label>
+                    </div>
+                    <div class="result-group">
+                        <div class="result-item">
+                            <span class="result-value" id="feet-to-haat-result">0</span>
+                            <span class="result-unit">haat</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="conversion-group">
+                    <h3>Feet to Meters</h3>
+                    <div class="input-group">
+                        <input type="number" id="feet-to-meters" placeholder="Enter feet" step="0.01">
+                        <label for="feet-to-meters">Feet</label>
+                    </div>
+                    <div class="result-group">
+                        <div class="result-item">
+                            <span class="result-value" id="feet-to-meters-result">0</span>
+                            <span class="result-unit">meters</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="conversion-group">
+                    <h3>Haat to Feet</h3>
+                    <div class="input-group">
+                        <input type="number" id="haat-to-feet" placeholder="Enter haat" step="0.01">
+                        <label for="haat-to-feet">Haat</label>
+                    </div>
+                    <div class="result-group">
+                        <div class="result-item">
+                            <span class="result-value" id="haat-to-feet-result">0</span>
+                            <span class="result-unit">feet</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Millimeter Conversion Section -->
+            <div class="conversion-section">
+                <h2 class="section-title">📐 Millimeter Conversions</h2>
+                
+                <div class="conversion-group">
+                    <h3>Millimeters to Other Units</h3>
+                    <div class="input-group">
+                        <input type="number" id="millimeters" placeholder="Enter millimeters" step="0.1">
+                        <label for="millimeters">Millimeters (mm)</label>
+                    </div>
+                    <div class="result-group">
+                        <div class="result-item">
+                            <span class="result-value" id="mm-to-cm">0</span>
+                            <span class="result-unit">cm</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-value" id="mm-to-inches">0</span>
+                            <span class="result-unit">inches</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-value" id="mm-to-feet">0</span>
+                            <span class="result-unit">feet</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="conversion-group">
+                    <h3>Other Units to Millimeters</h3>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <input type="number" id="cm-input" placeholder="Enter cm" step="0.01">
+                            <label for="cm-input">Centimeters</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="inches-input" placeholder="Enter inches" step="0.01">
+                            <label for="inches-input">Inches</label>
+                        </div>
+                    </div>
+                    <div class="result-group">
+                        <div class="result-item">
+                            <span class="result-value" id="other-to-mm">0</span>
+                            <span class="result-unit">mm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Standard Calculator Section -->
+            <div class="conversion-section calculator-section">
+                <h2 class="section-title">🧮 Standard Calculator</h2>
+                <div class="calculator-display">
+                    <div class="display-history" id="display-history"></div>
+                    <div class="display-current" id="display-current">0</div>
+                </div>
+                <div class="calculator-buttons">
+                    <button class="calc-btn operator" data-action="clear">C</button>
+                    <button class="calc-btn operator" data-action="backspace">⌫</button>
+                    <button class="calc-btn operator" data-action="percent">%</button>
+                    <button class="calc-btn operator" data-action="divide">÷</button>
+                    
+                    <button class="calc-btn number" data-value="7">7</button>
+                    <button class="calc-btn number" data-value="8">8</button>
+                    <button class="calc-btn number" data-value="9">9</button>
+                    <button class="calc-btn operator" data-action="multiply">×</button>
+                    
+                    <button class="calc-btn number" data-value="4">4</button>
+                    <button class="calc-btn number" data-value="5">5</button>
+                    <button class="calc-btn number" data-value="6">6</button>
+                    <button class="calc-btn operator" data-action="subtract">−</button>
+                    
+                    <button class="calc-btn number" data-value="1">1</button>
+                    <button class="calc-btn number" data-value="2">2</button>
+                    <button class="calc-btn number" data-value="3">3</button>
+                    <button class="calc-btn operator" data-action="add">+</button>
+                    
+                    <button class="calc-btn number" data-value="0">0</button>
+                    <button class="calc-btn number" data-value=".">.</button>
+                    <button class="calc-btn operator" data-action="equals">=</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="calculator-footer">
+            <p>Built for Engineers & Professionals</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
